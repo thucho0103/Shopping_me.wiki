@@ -1,6 +1,5 @@
 * route /auth/register  method : 
-**POST**
-+ body : ```json
+**POST** + body : ```json
  {
    "image" : "url"
  }

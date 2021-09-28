@@ -1,6 +1,8 @@
 * route /auth/register  method : 
-**POST** + body : ```json
+**POST** + body : 
+```json
  {
-   "image" : "url"
+   "email" : "abcd@gmail.com",
+   "password" : "abcd",
  }
 }

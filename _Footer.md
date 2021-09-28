@@ -5,3 +5,12 @@
    "password" : "abcd",
  }
 }
+
+
+* **POST** /auth/login
+```json
+ {
+   "email" : "abcd@gmail.com",
+   "password" : "abcd",
+ }
+}

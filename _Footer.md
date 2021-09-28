@@ -2,7 +2,7 @@
 ```json
  {
    "email" : "abcd@gmail.com",
-   "password" : "abcd",
+   "password" : "abcd"
  }
 }
 
@@ -11,6 +11,6 @@
 ```json
  {
    "email" : "abcd@gmail.com",
-   "password" : "abcd",
+   "password" : "abcd"
  }
 }

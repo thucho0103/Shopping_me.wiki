@@ -14,3 +14,8 @@
    "password" : "abcd"
  }
 }
+
+* **GET** /user/information
+```json
+ Bearer + accessToken
+}
